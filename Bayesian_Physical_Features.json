@@ -1,0 +1,41 @@
+{
+  "covariate_names": [
+    "Mw",
+    "Ra (km)",
+    "FC (%)",
+    "D50 (mm)",
+    "Vs1 (m/s)",
+    "Dw (m)",
+    "Age_P",
+    "Age_R",
+    "DT_AF",
+    "DT_Dune",
+    "DT_F",
+    "DT_FD",
+    "DT_FH",
+    "DT_FI",
+    "DT_FU",
+    "DT_VDF"
+  ],
+  "resistance_names": [
+    "FC (%)",
+    "D50 (mm)",
+    "Vs1 (m/s)",
+    "Dw (m)"
+  ],
+  "numeric_covariates": [
+    "Mw",
+    "Ra (km)",
+    "FC (%)",
+    "D50 (mm)",
+    "Vs1 (m/s)",
+    "Dw (m)"
+  ],
+  "categorical_covariates": [
+    "Age",
+    "DT"
+  ],
+  "pga_column": "PGA (g)",
+  "outcome_column": "Liq",
+  "event_column": "Event"
+}
